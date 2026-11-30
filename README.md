@@ -6,13 +6,13 @@ ScentStation là nền tảng ứng dụng công nghệ IoT nhằm xây dựng h
 
 ## 2. Nhóm sinh viên thực hiện
 
-| STT | Họ và tên | Mã số sinh viên |
-|:---:|---|:---:|
-| TV1 | Nguyễn Chánh Tư Duy | 058306002848 |
-| TV2 | Nguyễn Hoàng Khang | 092206002101 |
-| TV3 | Trương Hoàng Việt Hùng | 079206039582 |
-| TV4 | Đặng Ngọc Thùy Dung | 079306005262 |
-| TV5 | Tôn Thiên Thanh | 084306000518 |
+| STT | Họ và tên | Mã số sinh viên | Nhiệm vụ chính |
+|:---:|---|:---:|---|
+| TV1 | Nguyễn Chánh Tư Duy | 058306002848 | Xây dựng nền tảng hệ thống, đăng nhập và phân quyền theo vai trò, tách dữ liệu theo thương hiệu; quản lý nhân viên, thương hiệu, danh mục nước hoa và nhật ký audit; quản lý mã nguồn, kiểm tra và hoàn thiện dự án|
+| TV2 | Nguyễn Hoàng Khang | 092206002101 | Thiết kế model dữ liệu cho các bảng nghiệp vụ; quản lý máy và slot; quản lý tồn kho (nạp, thay chai, đối soát) và checklist bảo trì. |
+| TV3 | Trương Hoàng Việt Hùng | 079206039582 | Giám sát thiết bị (heartbeat, online/offline); quản lý cảnh báo (tiếp nhận, giao việc, xử lý, quá hạn); xây dựng dashboard |
+| TV4 | Đặng Ngọc Thùy Dung | 079306005262 | Xử lý bán hàng và thanh toán an toàn (tạo đơn, webhook chống trùng, lệnh xịt chỉ một lần); quản lý giao dịch (hoàn tiền, xác nhận thủ công, thử lại) và đối chiếu với nhà cung cấp thanh toán |
+| TV5 | Tôn Thiên Thanh | 084306000518 | Xây dựng API thiết bị, chương trình giả lập máy kiosk và giao diện khách chọn mùi, quét QR thanh toán; quản lý bảo trì (phiếu, checklist, xịt thử, báo cáo bảo trì)|
 
 
 ## 3. Cấu trúc thư mục
